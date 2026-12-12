@@ -1,0 +1,1 @@
+Open index.html or use VS Code Live Server. Keep assets, style.css and motion.js in the same folder. Internet is required for Google Fonts and Font Awesome. Reduced motion settings are respected. Confirm permission to publish contact details.
